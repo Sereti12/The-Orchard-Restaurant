@@ -1,4 +1,4 @@
-The-Orchard-Restaurant# The Orchard Restaurant
+# The Orchard Restaurant
 
 ## 1. Project Overview
 
